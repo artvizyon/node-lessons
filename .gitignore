@@ -1,0 +1,8 @@
+_zLOG
+
+/node_modules
+node_modules/
+
+
+.env
+.env.local
